@@ -6,9 +6,9 @@ With CueParcel, you can shift and preview the timing of multiple SRT files offli
 
 [Windows x64](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-windows-x64.zip) · [macOS Apple Silicon](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-macos-arm64.zip) · [macOS Intel](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-macos-x64.zip) · [Android](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-android.apk) · [SHA256SUMS](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/SHA256SUMS)
 
-![CueParcel desktop window with a preview of subtitle timing changes](docs/desktop.png)
+![CueParcel on desktop before any subtitle files are selected](docs/screens/en/desktop.png)
 
-<img src="docs/android.png" width="260" alt="CueParcel subtitle timing preview on Android">
+<img src="docs/screens/en/android.png" width="260" alt="CueParcel on Android with an empty file list at startup">
 
 ## Install
 
@@ -35,13 +35,13 @@ Select `episode-01.srt` and `episode-02.srt` and keep the default **Later** sett
 
 Both ends move by 1.5 seconds, so the cue still lasts two seconds. If both files pass the checks, the ZIP contains both adjusted files. The same offset applies throughout each file, so it cannot correct a delay that grows during playback.
 
-<img src="docs/step-1.png" width="760" alt="Simplified Chinese interface showing episode 1 skipped and episode 2 ready after a 3000 ms shift earlier">
+<img src="docs/screens/en/step-1.png" width="760" alt="With Earlier set to 3000 ms, episode 1 is skipped and episode 2 is ready to export">
 
-Moving the subtitles 3000 ms earlier puts the first cue of episode 1 before zero, so CueParcel skips that file (Simplified Chinese interface).
+The first cue in episode 1 starts at 2 seconds. Moving it 3000 ms earlier puts it before zero, so CueParcel skips the entire file.
 
-<img src="docs/step-2.png" width="760" alt="Simplified Chinese interface showing both episodes ready, with the first cues starting at 3.5 and 5.5 seconds">
+<img src="docs/screens/en/step-2.png" width="760" alt="With Later set to 1500 ms, the first cues start at 3.5 and 5.5 seconds">
 
-Choose **Later** and enter 1500 ms. Both episodes are now ready to export (Simplified Chinese interface).
+Choose **Later** and enter 1500 ms. Both episodes are now ready to export.
 
 ## File limits and privacy
 

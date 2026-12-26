@@ -6,9 +6,9 @@ CueParcel では、複数の SRT 字幕のずれをオフラインで一括調�
 
 [Windows x64](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-windows-x64.zip) · [macOS Apple Silicon](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-macos-arm64.zip) · [macOS Intel](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-macos-x64.zip) · [Android](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-android.apk) · [SHA256SUMS](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/SHA256SUMS)
 
-![デスクトップ版 CueParcel で字幕の調整前後の時刻を確認する画面](docs/desktop.png)
+![デスクトップ版 CueParcel の起動画面。字幕ファイルは未選択](docs/screens/ja/desktop.png)
 
-<img src="docs/android.png" width="260" alt="Android 版 CueParcel の字幕プレビュー画面">
+<img src="docs/screens/ja/android.png" width="260" alt="Android 版 CueParcel の起動画面。字幕ファイルは未選択">
 
 ## インストールとセキュリティ警告
 
@@ -35,13 +35,13 @@ CueParcel では、複数の SRT 字幕のずれをオフラインで一括調�
 
 開始と終了がともに 1.5 秒遅くなり、表示時間は 2 秒のままです。両方のファイルがチェックを通れば、調整済みの字幕が 2 話分とも ZIP に入ります。すべての字幕を同じ時間だけずらすため、再生が進むにつれて大きくなるずれは一度の調整では解消できません。
 
-<img src="docs/step-1.png" width="760" alt="簡体字中国語の画面。3000 ミリ秒早めた結果、第 1 話はスキップされ、第 2 話のみ保存可能">
+<img src="docs/screens/ja/step-1.png" width="760" alt="3000 ミリ秒早めると、第 1 話はスキップされ、第 2 話のみ保存可能">
 
-3000 ミリ秒早めると、第 1 話の最初の字幕が 0 秒より前に来るため、ファイルごとスキップされます（簡体字中国語の画面）。
+第 1 話の最初の字幕は 2 秒から始まります。3000 ミリ秒早めると開始時刻が負になるため、ファイルごとスキップされます。
 
-<img src="docs/step-2.png" width="760" alt="簡体字中国語の画面。1500 ミリ秒遅らせた結果、最初の字幕は第 1 話で 3.5 秒、第 2 話で 5.5 秒から開始">
+<img src="docs/screens/ja/step-2.png" width="760" alt="1500 ミリ秒遅らせると、最初の字幕は第 1 話では 3.5 秒、第 2 話では 5.5 秒から開始">
 
-1500 ミリ秒遅らせる設定に変えると、両方の字幕を保存できます（簡体字中国語の画面）。
+1500 ミリ秒遅らせる設定に変えると、両方の字幕を保存できます。
 
 ## ファイルの制限とプライバシー
 

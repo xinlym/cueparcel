@@ -6,9 +6,9 @@ CueParcel 可离线批量调整 SRT 字幕时间，预览调整效果后将副�
 
 [Windows x64](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-windows-x64.zip) · [macOS Apple Silicon](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-macos-arm64.zip) · [macOS Intel](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-macos-x64.zip) · [Android](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/CueParcel-android.apk) · [SHA256SUMS](https://github.com/xinlym/cueparcel/releases/download/v1.0.0/SHA256SUMS)
 
-![CueParcel 桌面版预览字幕调整前后的时间](docs/desktop.png)
+![CueParcel 桌面版启动界面，尚未选择字幕文件](docs/screens/zh-CN/desktop.png)
 
-<img src="docs/android.png" width="260" alt="CueParcel 安卓版字幕时间调整预览">
+<img src="docs/screens/zh-CN/android.png" width="260" alt="CueParcel 安卓版启动界面，尚未选择字幕文件">
 
 ## 安装与系统提示
 
@@ -35,13 +35,13 @@ CueParcel 可离线批量调整 SRT 字幕时间，预览调整效果后将副�
 
 开始和结束时间都推后了 1.5 秒，字幕仍显示 2 秒。如果两个文件都符合要求，压缩包里就会有两份调整后的字幕。每条字幕移动的时间都一样，因此无法用一次调整解决越播越不同步的问题。
 
-<img src="docs/step-1.png" width="760" alt="简体中文界面，提前 3000 毫秒，第一集被跳过，第二集可导出">
+<img src="docs/screens/zh-CN/step-1.png" width="760" alt="提前 3000 毫秒后，第一集被跳过，第二集可导出">
 
-提前 3000 毫秒后，第一集的首条字幕会早于零，整份文件被跳过（简体中文界面）。
+第一集的首条字幕从第 2 秒开始。提前 3000 毫秒后，开始时间早于零，整份文件被跳过。
 
-<img src="docs/step-2.png" width="760" alt="简体中文界面，延后 1500 毫秒，两集首条字幕分别从 3.5 秒和 5.5 秒开始">
+<img src="docs/screens/zh-CN/step-2.png" width="760" alt="延后 1500 毫秒后，两集首条字幕分别从第 3.5 秒和第 5.5 秒开始">
 
-改为延后 1500 毫秒，两集都可以导出（简体中文界面）。
+改为延后 1500 毫秒，两集都可以导出。
 
 ## 文件限制与隐私
 
